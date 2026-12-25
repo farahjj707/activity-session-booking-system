@@ -37,9 +37,9 @@ public class LoginController {
     private Label labelErrorPass;
 
     // Database credentials
-    private static final String URL = "jdbc:postgresql://localhost:5432/postgres";
-    private static final String USER = "postgres";
-    private static final String PASSWORD = "123456";
+
+
+
 
     @FXML
     public void initialize() {
@@ -55,7 +55,7 @@ public class LoginController {
     private Connection connectDB() {
         try {
             Class.forName("org.postgresql.Driver");
-            return DriverManager.getConnection(URL, USER, PASSWORD);
+            return Database.getConnection();
         } catch (ClassNotFoundException e) {
             showAlert("Driver Error", "PostgreSQL driver not found!");
             return null;
