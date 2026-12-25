@@ -271,7 +271,7 @@ public class SessionDAO {
 
     public static void bookSession(int sessionId, int customerId) throws SQLException {
         String insertBooking = "INSERT INTO booking (session_sid, costumer_uid) VALUES (?, ?)";
-        String updateSession = "UPDATE session SET realnum = realnum + 1 WHERE sid = ?";
+        String updateSession = "UPDATE session SET realnum = realnum + 1 WHERE sid = ? AND realnum < cap";
 
         try (Connection con = Database.getConnection()) {
             con.setAutoCommit(false);
@@ -279,12 +279,19 @@ public class SessionDAO {
             try (PreparedStatement ps1 = con.prepareStatement(insertBooking);
                  PreparedStatement ps2 = con.prepareStatement(updateSession)) {
 
+                ps2.setInt(1, sessionId);
+                if (ps2.executeUpdate() != 1) throw new SQLException("Session is full or unavailable");
+                try (PreparedStatement check = con.prepareStatement(
+                        "SELECT 1 FROM booking WHERE session_sid = ? AND costumer_uid = ?")) {
+                    check.setInt(1, sessionId);
+                    check.setInt(2, customerId);
+                    try (ResultSet rs = check.executeQuery()) {
+                        if (rs.next()) throw new SQLException("Customer is already booked");
+                    }
+                }
                 ps1.setInt(1, sessionId);
                 ps1.setInt(2, customerId);
                 ps1.executeUpdate();
-
-                ps2.setInt(1, sessionId);
-                ps2.executeUpdate();
 
                 con.commit();
             } catch (SQLException e) {
@@ -321,7 +328,7 @@ public class SessionDAO {
 
     public static void cancelBooking(int sessionId, int customerId) throws SQLException {
         String deleteBooking = "DELETE FROM booking WHERE session_sid = ? AND costumer_uid = ?";
-        String updateSession = "UPDATE session SET realnum = realnum - 1 WHERE sid = ?";
+        String updateSession = "UPDATE session SET realnum = realnum - 1 WHERE sid = ? AND realnum > 0";
 
         try (Connection con = Database.getConnection()) {
             con.setAutoCommit(false);
@@ -331,10 +338,9 @@ public class SessionDAO {
 
                 ps1.setInt(1, sessionId);
                 ps1.setInt(2, customerId);
-                ps1.executeUpdate();
-
+                if (ps1.executeUpdate() != 1) throw new SQLException("Booking not found");
                 ps2.setInt(1, sessionId);
-                ps2.executeUpdate();
+                if (ps2.executeUpdate() != 1) throw new SQLException("Invalid session occupancy");
 
                 con.commit();
             } catch (SQLException e) {
@@ -382,4 +388,3 @@ public class SessionDAO {
         return list;
     }
 }
-

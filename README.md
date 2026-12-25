@@ -61,3 +61,13 @@ Database credentials must be configured locally. A complete database initializat
 ## Project Purpose
 
 This project demonstrates desktop application development, database management, object-oriented programming, and the implementation of a multi-role activity booking system.
+
+## Architecture
+
+![Application layers](docs/architecture.svg)
+
+## Configuration and tests
+
+Provide `DB_URL`, `DB_USER` and `DB_PASSWORD` in the local environment, not in source code. The original complete application database schema must be supplied locally. Run `mvn -B verify` using JDK 23. To run the desktop UI, use `mvn javafx:run`. Set `RUN_DB_TESTS=1` only against an expendable test database. CI starts its own isolated PostgreSQL service; it does not connect to a personal database. The integration test schema is limited to booking behavior, not a complete application schema.
+
+Rotate any previously exposed database passwords. Booking now prevents over-capacity and duplicate reservations; cancellation only decrements occupancy when a booking was actually removed. The original authentication approach requires a password-hashing migration before production use.

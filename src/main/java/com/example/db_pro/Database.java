@@ -2,23 +2,14 @@ package com.example.db_pro;
 import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.SQLException;
-public class Database {
-
-
-
-
-
-
-        private static final String URL = "jdbc:postgresql://localhost:5432/postgres";
-        private static final String USER = "postgres";
-        private static final String PASSWORD = "123456";
-
-        public static Connection getConnection() throws SQLException {
-            return DriverManager.getConnection(URL, USER, PASSWORD);
-        }
+public final class Database {
+    private Database() {}
+    public static Connection getConnection() throws SQLException {
+        String url = System.getenv("DB_URL");
+        String user = System.getenv("DB_USER");
+        String password = System.getenv("DB_PASSWORD");
+        if (url == null || user == null || password == null)
+            throw new SQLException("Set DB_URL, DB_USER and DB_PASSWORD before starting.");
+        return DriverManager.getConnection(url, user, password);
     }
-
-
-
-
-
+}
