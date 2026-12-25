@@ -1,0 +1,71 @@
+/* ========= COMMON STYLE ========= */
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 14px;
+}
+
+/* ============================
+   Transparent TextArea (no white while typing or focusing)
+   ============================ */
+
+.text-area {
+    -fx-background-color: transparent;           /* outer area */
+    -fx-control-inner-background: transparent;   /* typing area */
+    -fx-background-insets: 0;
+    -fx-background-radius: 0;
+    -fx-border-color: transparent;
+    -fx-border-width: 0;
+    -fx-text-fill: #4b4b4b;                      /* text color */
+}
+
+/* When focused (clicked or double-clicked) */
+.text-area:focused {
+    -fx-background-color: transparent;
+    -fx-control-inner-background: transparent;
+}
+
+/* Inner scrolling area (this one removes the white flash) */
+.text-area .scroll-pane,
+.text-area .scroll-pane .viewport,
+.text-area .content {
+    -fx-background-color: transparent !important;
+    -fx-control-inner-background: transparent !important;
+}
+
+/* Remove default white highlight on selection */
+.text-area .content {
+    -fx-highlight-fill: #ffb6c1;     /* soft pink highlight */
+    -fx-highlight-text-fill: #4b4b4b;
+}
+
+/* Optional: customize caret (blinking line) */
+.text-area .caret {
+    -fx-stroke: #ff79a9;             /* pink caret */
+}
+
+
+/* ========= COMBOBOX STYLE ========= */
+.combo-box {
+    -fx-background-color: transparent;
+    -fx-control-inner-background: transparent;
+    -fx-border-color: #f8a8c3;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-text-fill: #4b4b4b;
+}
+
+/* combo box when opened */
+.combo-box-popup .list-cell {
+    -fx-background-color: #ffefd5; /* soft yellow dropdown */
+    -fx-text-fill: #4b4b4b;
+}
+
+.combo-box-popup .list-cell:hover {
+    -fx-background-color: #ffd6e0; /* pink hover */
+}
+
+/* remove focus ring */
+.combo-box:focused {
+    -fx-background-color: transparent;
+    -fx-border-color: #ff79a9;
+}

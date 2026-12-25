@@ -1,0 +1,55 @@
+
+.text-field { //for textfield
+    -fx-background-color: #f5b8c1;
+    -fx-background-radius: 25;
+    -fx-border-radius: 25;
+    -fx-border-color: transparent;
+    -fx-text-fill: #000000;
+    -fx-prompt-text-fill: #7a5b68;
+    -fx-font-size: 14px;
+    -fx-padding: 0 10 0 10;
+}
+
+.text-field:focused {
+    -fx-background-color: #f3aab6;
+}
+
+.button {
+    -fx-background-color: #f5b8c1;
+    -fx-text-fill: #2e003e;           /* بنفسجي غامق */
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 25;
+    -fx-border-radius: 25;
+    -fx-border-color: white;
+    -fx-border-width: 2;
+    -fx-cursor: hand;
+    -fx-padding: 5px 25px;
+}
+
+
+.button:hover {
+    -fx-background-color: #f3aab6;
+}
+
+.button:pressed {
+    -fx-background-color: #e395a3;
+    -fx-text-fill: white;
+}
+.label {
+    -fx-text-fill: #7a5b68;
+    -fx-font-size: 14px;
+    -fx-font-family: "System";
+    -fx-font-weight: normal;
+}
+.label:hover {
+    -fx-underline: true;
+    -fx-cursor: hand;
+}
+
+.icon-label {
+    -fx-text-fill: #2e003e;
+    -fx-font-size: 16px;
+    -fx-font-family: "System Bold";
+    -fx-font-weight: bold;
+}

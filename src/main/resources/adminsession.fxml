@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="320.0" prefWidth="581.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.db_pro.adminSessController">
+   <children>
+      <AnchorPane layoutX="4.0" layoutY="41.0" prefHeight="279.0" prefWidth="557.0">
+         <children>
+            <ImageView fitHeight="378.0" fitWidth="582.0" layoutX="-5.6" layoutY="-44.0" pickOnBounds="true" preserveRatio="true" AnchorPane.bottomAnchor="-56.0" AnchorPane.leftAnchor="-6.0" AnchorPane.rightAnchor="-20.0" AnchorPane.topAnchor="-44.0">
+               <image>
+                  <Image url="@image/admins.jpg" />
+               </image>
+            </ImageView>
+            <Button fx:id="reportsiss" layoutX="23.0" layoutY="-25.0" mnemonicParsing="false" onAction="#generateReport" opacity="0.0" prefHeight="27.0" prefWidth="138.0" text="Button" />
+            <Button fx:id="addsess" layoutX="199.0" layoutY="-29.0" mnemonicParsing="false" onAction="#addSess" opacity="0.0" prefHeight="41.0" prefWidth="148.0" text="Button" />
+            <Button fx:id="sarchsess" layoutX="394.0" layoutY="-26.0" mnemonicParsing="false" onAction="#searchSess" opacity="0.0" prefHeight="34.0" prefWidth="148.0" text="Button" />
+            <Button fx:id="delete" layoutX="422.0" layoutY="70.0" mnemonicParsing="false" onAction="#deleteSess" opacity="0.0" prefHeight="34.0" prefWidth="138.0" text="Button" />
+            <Button fx:id="update" layoutX="424.0" layoutY="140.0" mnemonicParsing="false" onAction="#updateSess" opacity="0.0" prefHeight="34.0" prefWidth="138.0" text="Button" />
+            <Button fx:id="toadminhome" layoutX="17.0" layoutY="242.0" mnemonicParsing="false" onAction="#goBackHome" opacity="0.0" prefHeight="33.0" prefWidth="115.0" text="Button" />
+            <ScrollPane layoutX="38.0" layoutY="17.0" prefHeight="211.0" prefWidth="369.0">
+               <content>
+                  <TableView fx:id="tableView" prefHeight="221.0" prefWidth="369.0" stylesheets="@tables.css">
+                    <columns>
+                      <TableColumn fx:id="selectColumn" minWidth="6.666656494140625" prefWidth="12.66668701171875" />
+                      <TableColumn fx:id="idColumn" prefWidth="20.0" text="id" />
+                        <TableColumn fx:id="nameColumn" prefWidth="71.33334350585938" text="name" />
+                        <TableColumn fx:id="coachColumn" prefWidth="57.333343505859375" text="coach" />
+                        <TableColumn fx:id="timeColumn" prefWidth="76.0" text="time" />
+                        <TableColumn fx:id="capacityColumn" prefWidth="62.39996337890625" text="capcity" />
+                        <TableColumn fx:id="realColumn" prefWidth="60.0" text="num" />
+                    </columns>
+                  </TableView>
+               </content>
+            </ScrollPane>
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

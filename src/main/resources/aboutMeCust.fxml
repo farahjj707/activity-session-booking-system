@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.collections.FXCollections?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="471.0" prefWidth="357.0" stylesheets="@myStyle.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.db_pro.aboutMeCustController">
+    <children>
+        <RadioButton mnemonicParsing="false" text="RadioButton" />
+        <ImageView fitHeight="480.0" fitWidth="363.0" layoutY="-9.0" pickOnBounds="true" preserveRatio="true">
+            <image>
+                <Image url="@image/yellow.png" />
+            </image>
+        </ImageView>
+        <ComboBox layoutX="132.0" layoutY="251.0" prefHeight="26.0" prefWidth="172.0" visible="false">
+            <items>
+                <FXCollections fx:factory="observableArrayList">
+                    <String fx:value="Sport" />
+                    <String fx:value="Education" />
+                    <String fx:value="Art" />
+                    <String fx:value="OutDoors" />
+                </FXCollections>
+            </items>
+        </ComboBox>
+
+        <Label layoutX="56.0" layoutY="16.0" prefHeight="28.0" prefWidth="68.0" text="First Name" textFill="#2e003e">
+            <font>
+                <Font name="Berlin Sans FB Demi Bold" size="13.0" />
+            </font>
+        </Label>
+        <TextField fx:id="Fname" layoutX="132.0" layoutY="15.0" prefHeight="28.0" prefWidth="172.0" />
+        <Label layoutX="58.0" layoutY="55.0" prefHeight="28.0" prefWidth="68.0" text="Last Name">
+            <font>
+                <Font name="Berlin Sans FB Demi Bold" size="13.0" />
+            </font>
+        </Label>
+        <TextField fx:id="Lname" layoutX="131.0" layoutY="55.0" prefHeight="28.0" prefWidth="172.0" />
+        <Label layoutX="60.0" layoutY="95.0" prefHeight="28.0" prefWidth="68.0" text="Birth Date">
+            <font>
+                <Font name="Berlin Sans FB Demi Bold" size="13.0" />
+            </font>
+        </Label>
+        <Label layoutX="72.0" layoutY="172.0" prefHeight="28.0" prefWidth="40.0" text="Email">
+            <font>
+                <Font name="Berlin Sans FB Demi Bold" size="13.0" />
+            </font>
+        </Label>
+        <TextField fx:id="emailF" layoutX="135.0" layoutY="172.0" prefHeight="28.0" prefWidth="172.0" />
+        <Label layoutX="68.0" layoutY="208.0" prefHeight="28.0" prefWidth="54.0" text="Phone">
+            <font>
+                <Font name="Berlin Sans FB Demi Bold" size="13.0" />
+            </font>
+        </Label>
+        <TextField fx:id="phoneF" layoutX="135.0" layoutY="208.0" prefHeight="28.0" prefWidth="172.0" />
+        <Label layoutX="62.0" layoutY="250.0" prefHeight="28.0" prefWidth="68.0" text="Address">
+            <font>
+                <Font name="Berlin Sans FB Demi Bold" size="13.0" />
+            </font>
+        </Label>
+        <TextField fx:id="locationF" layoutX="135.0" layoutY="250.0" prefHeight="28.0" prefWidth="172.0" />
+        <Label layoutX="62.0" layoutY="136.0" prefHeight="28.0" prefWidth="68.0" text="Gender">
+            <font>
+                <Font name="Berlin Sans FB Demi Bold" size="13.0" />
+            </font>
+        </Label>
+        <Button fx:id="update" layoutX="158.0" layoutY="366.0" mnemonicParsing="false" onAction="#updateAction" prefHeight="36.0" prefWidth="119.0" style="-fx-background-color: #f56896;" text="Update" textFill="#ede1e1">
+            <font>
+                <Font name="Berlin Sans FB" size="14.0" />
+            </font>
+        </Button>
+        <DatePicker fx:id="BD" layoutX="134.0" layoutY="96.0" prefHeight="26.0" prefWidth="172.0" />
+        <RadioButton fx:id="F" layoutX="228.0" layoutY="141.0" mnemonicParsing="false" text="F">
+            <font>
+                <Font name="Berlin Sans FB Demi Bold" size="12.0" />
+            </font>
+        </RadioButton>
+        <RadioButton fx:id="M" layoutX="159.0" layoutY="142.0" mnemonicParsing="false" text="M">
+            <font>
+                <Font name="Berlin Sans FB Demi Bold" size="12.0" />
+            </font>
+        </RadioButton>
+        <Label fx:id="passLabel" layoutX="59.0" layoutY="293.0" prefHeight="28.0" prefWidth="68.0" text="Passowrd">
+            <font>
+                <Font name="Berlin Sans FB Demi Bold" size="13.0" />
+            </font>
+        </Label>
+        <PasswordField fx:id="passF" layoutX="135.0" layoutY="291.0" prefHeight="26.0" prefWidth="172.0" />
+
+    </children>
+</AnchorPane>

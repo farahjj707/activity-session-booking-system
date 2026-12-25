@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="291.0" prefWidth="496.0" stylesheets="@emailStyle.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.db_pro.emailController">
+   <children>
+      <AnchorPane prefHeight="291.0" prefWidth="510.0">
+         <children>
+            <ImageView fitHeight="285.0" fitWidth="510.0" layoutY="5.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@image/email.jpg" />
+               </image>
+            </ImageView>
+            <TextArea fx:id="theemail" layoutX="91.0" layoutY="87.0" prefHeight="88.0" prefWidth="313.0" />
+            <Button fx:id="send" layoutX="201.0" layoutY="182.0" mnemonicParsing="false" opacity="0.0" prefHeight="26.0" prefWidth="107.0" text="Button" />
+            <Button fx:id="toadminhome" layoutX="31.0" layoutY="230.0" mnemonicParsing="false" opacity="0.0" prefHeight="30.0" prefWidth="107.0" text="Button" />
+            <ComboBox fx:id="namesc" layoutX="131.0" layoutY="14.0" prefHeight="39.0" prefWidth="244.0" />
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

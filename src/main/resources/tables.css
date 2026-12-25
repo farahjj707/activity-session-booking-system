@@ -1,0 +1,51 @@
+/* ====== TABLE HEADER ====== */
+.table-view .column-header {
+    -fx-background-color: pink;       /* خلفية Header وردي */
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: purple;            /* نص Header بنفسجي */
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-alignment: CENTER;
+}
+
+/* ====== TABLE CELLS ====== */
+.table-view .table-row-cell .text {
+    -fx-fill: purple;                 /* نص الصفوف بنفسجي */
+}
+
+.table-cell {
+    -fx-text-fill: purple;            /* دعم إضافي للون البنفسجي */
+}
+
+/* ====== TABLE FIRST COLUMN CHECKBOX ====== */
+.table-view .table-column .check-box {
+    -fx-alignment: CENTER;
+}
+
+/* ====== ROWS ALTERNATE COLOR ====== */
+.table-row-cell:odd {
+    -fx-background-color: #f9f9f9;
+}
+.table-row-cell:even {
+    -fx-background-color: #ffffff;
+}
+
+/* ====== HOVER EFFECT ====== */
+.table-row-cell:hover {
+    -fx-background-color: #ffe6f2;   /* وردي فاتح عند المرور */
+}
+
+/* ====== LABELS INSIDE VBOX ====== */
+.vbox .label {
+    -fx-background-color: pink;       /* خلفية وردي لكل Label داخل VBox */
+    -fx-text-fill: purple;            /* نص البنفسجي */
+    -fx-padding: 5px;
+    -fx-font-weight: bold;
+}
+
+/* ====== OPTIONAL: ScrollPane Background ====== */
+.scroll-pane .viewport {
+    -fx-background-color: transparent; /* حتى يظهر خلفية الجدول بشكل واضح */
+}

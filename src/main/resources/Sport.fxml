@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="338.0" prefWidth="600.0" stylesheets="@title.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.db_pro.SportController">
+    <children>
+        <ImageView fx:id="SportImage" fitHeight="338.0" fitWidth="600.0" pickOnBounds="true" preserveRatio="true">
+            <image>
+                <Image url="@image/img.png" />
+            </image>
+        </ImageView>
+        <Label fx:id="footLabel" alignment="CENTER" contentDisplay="CENTER" layoutX="92.0" layoutY="159.0" prefHeight="18.0" prefWidth="142.0" style="-fx-font-weight: bold; -fx-background-color: transparent;" text="FootBall" textFill="#0a0220">
+            <font>
+                <Font size="13.0" />
+            </font>
+        </Label>
+        <Button fx:id="footBtn" layoutX="101.0" layoutY="29.0" mnemonicParsing="false" onAction="#openFootPage" prefHeight="118.0" prefWidth="124.0" style="-fx-background-color: transparent;" />
+        <Label fx:id="fitLabel" alignment="CENTER" layoutX="363.0" layoutY="151.0" prefHeight="18.0" prefWidth="78.0" style="-fx-background-color: transparent; -fx-font-weight: bold;" text="Fitness">
+            <font>
+                <Font size="13.0" />
+            </font>
+        </Label>
+        <Button fx:id="fitBtn" layoutX="339.0" layoutY="34.0" mnemonicParsing="false" onAction="#openFitPage" prefHeight="108.0" prefWidth="142.0" style="-fx-background-color: transparent;" />
+        <Label fx:id="swimLabel" alignment="CENTER" layoutX="239.0" layoutY="278.0" prefHeight="18.0" prefWidth="78.0" style="-fx-background-color: transparent; -fx-font-weight: bold;" text="Swimming">
+            <font>
+                <Font size="13.0" />
+            </font>
+        </Label>
+        <Button fx:id="swimBtn" layoutX="200.0" layoutY="173.0" mnemonicParsing="false" onAction="#openSwimPage" prefHeight="98.0" prefWidth="150.0" style="-fx-background-color: transparent;" />
+        <Button fx:id="beforeBtn" layoutX="22.0" layoutY="275.0" mnemonicParsing="false" onAction="#goBack" prefHeight="26.0" prefWidth="124.0" style="-fx-background-color: transparent; -fx-border-color: transparent; -fx-text-fill: transparent; -fx-cursor: hand; -fx-padding: 0;" />
+    </children>
+</AnchorPane>

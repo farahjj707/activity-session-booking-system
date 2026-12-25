@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="471.0" prefWidth="357.0" stylesheets="@myStyle.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.db_pro.forgetPasswordController">
+    <children>
+        <ImageView fitHeight="480.0" fitWidth="363.0" layoutY="-9.0" pickOnBounds="true" preserveRatio="true">
+            <image>
+                <Image url="@image/yellow.png" />
+            </image>
+        </ImageView>
+        <TextField fx:id="phoneField" layoutX="46.0" layoutY="140.0" prefHeight="36.0" prefWidth="280.0" promptText="               Enter your Phone number" />
+        <Button fx:id="change" layoutX="126.0" layoutY="368.0" mnemonicParsing="false" onAction="#changeAction" prefHeight="36.0" prefWidth="119.0" style="-fx-background-color: #f56896;" text="Change" textFill="#ede1e1" visible="false">
+            <font>
+                <Font name="Berlin Sans FB" size="14.0" />
+            </font>
+        </Button>
+        <TextField fx:id="newPass" layoutX="131.0" layoutY="270.0" prefHeight="36.0" prefWidth="161.0" visible="false" />
+        <Label fx:id="label1" layoutX="25.0" layoutY="278.0" prefHeight="20.0" prefWidth="102.0" text="New Password" visible="false" />
+        <TextField fx:id="confPass" layoutX="131.0" layoutY="318.0" prefHeight="36.0" prefWidth="161.0" visible="false" />
+        <Label fx:id="label2" layoutX="14.0" layoutY="326.0" prefHeight="20.0" prefWidth="112.0" text="Confirm Password" visible="false" />
+        <TextField fx:id="emailField" layoutX="45.0" layoutY="96.0" prefHeight="36.0" prefWidth="280.0" promptText="                    Enter your Email" />
+        <Label layoutX="26.0" layoutY="40.0" prefHeight="46.0" prefWidth="314.0" text="   Email &amp; Phone number for safety enssurence!" />
+        <Button fx:id="Verifybtn" layoutX="122.0" layoutY="195.0" mnemonicParsing="false" onAction="#VerifyAction" prefHeight="36.0" prefWidth="119.0" style="-fx-background-color: #f56896;" text="Verify" textFill="#ede1e1">
+            <font>
+                <Font name="Berlin Sans FB" size="14.0" />
+            </font>
+        </Button>
+
+    </children>
+</AnchorPane>
